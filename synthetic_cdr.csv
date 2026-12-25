@@ -1,0 +1,6 @@
+Synthetic CDR demo
+All identifiers are fictional
+calling_number,called_number,timestamp,duration_seconds
+TEST-001,TEST-002,2026-01-10T02:20:00+05:30,23
+TEST-002,TEST-001,2026-01-10T03:10:00+05:30,45
+TEST-001,TEST-003,2026-01-10T03:35:00+05:30,-5
